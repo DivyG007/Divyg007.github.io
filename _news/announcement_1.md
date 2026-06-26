@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2026-04-25 10:00:00-0400
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Excited to be working with [Prof. Vineet Gandhi](https://vineet-gandhi.github.io) and [Prof. Makarand Tapaswi](https://makarandtapaswi.github.io) at [Center for Visual Information Technology](https://cvit.iiit.ac.in).

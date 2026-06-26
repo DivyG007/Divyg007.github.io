@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='https://cvit.iiit.ac.in'>CVIT, IIIT Hyderabad</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
@@ -23,11 +23,9 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-[CVIT, IIIT Hyderabad](https://cvit.iiit.ac.in)
+Hi! I am currently a third year cs bachelors student at [IIIT Hyderabad](https://iiit.ac.in). 
 
-Hi! I am currently a third year cs bachelors student at [IIIT Hyderabad](https://iiit.ac.in). As an undegraduate researcher, I am currently working with [Prof. Vineet Gandhi](https://vineet-gandhi.github.io) and [Prof. Makarand Tapaswi](https://makarandtapaswi.github.io) on the applications of vision-language models with a focus in the area of movie understanding.
-# Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+As an undegraduate researcher, I am currently working with [Prof. Vineet Gandhi](https://vineet-gandhi.github.io) and [Prof. Makarand Tapaswi](https://makarandtapaswi.github.io) on the applications of vision-language models with a focus in the area of movie understanding.
 
-Outside of research, I enjoy cinema, table-tennis, trekking, going on concerts and just exploring places. 
+Outside of research, I enjoy cinema, table-tennis, trekking, going on concerts and just exploring new places. 
 
-#Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
