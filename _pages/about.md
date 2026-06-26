@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='https://cvit.iiit.ac.in'>CVIT, IIIT Hyderabad</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='https://cvit.iiit.ac.in'>CVIT, IIIT Hyderabad</a>.
 
 profile:
   align: right
@@ -27,5 +27,5 @@ Hi! I am currently a third year cs bachelors student at [IIIT Hyderabad](https:/
 
 As an undegraduate researcher, I am currently working with [Prof. Vineet Gandhi](https://vineet-gandhi.github.io) and [Prof. Makarand Tapaswi](https://makarandtapaswi.github.io) on the applications of vision-language models with a focus in the area of movie understanding.
 
-Outside of research, I enjoy cinema, table-tennis, trekking, going on concerts and just exploring new places. 
+Outside of research, I enjoy cinema, table-tennis, trekking, going to concerts and just exploring new places. 
 
