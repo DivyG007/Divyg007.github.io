@@ -23,9 +23,9 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-Hi! I am currently a third year cs bachelors student at [IIIT Hyderabad](https://iiit.ac.in). 
+
+Hi! I am currently a third year cs bachelors student at [IIIT Hyderabad](https://iiit.ac.in).
 
 As an undegraduate researcher, I am currently working with [Prof. Vineet Gandhi](https://vineet-gandhi.github.io) and [Prof. Makarand Tapaswi](https://makarandtapaswi.github.io) on the applications of vision-language models with a focus in the area of movie understanding.
 
-Outside of research, I enjoy cinema, table-tennis, trekking, going to concerts and just exploring new places. 
-
+Outside of research, I enjoy cinema, table-tennis, trekking, going to concerts and just exploring new places.
